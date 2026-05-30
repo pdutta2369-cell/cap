@@ -1,1 +1,6 @@
 GET http://localhost:4004/odata/v4/product/printHelloWorld(input='Hey')
+
+
+GET http://localhost:4004/odata/v4/product/add(n1=5,n2=10)
+
+GET http://localhost:4004/odata/v4/product/myobject(input=1)
